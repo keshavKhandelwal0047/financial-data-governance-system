@@ -1,0 +1,837 @@
+transaction_id,customer_id,transaction_date,amount,currency,merchant_category,payment_method,transaction_status,location,Missing Customer ID,Duplicate Transaction,Invalid Amount,Inconsistent Currency,Invalid Payment Method,Invalid Transaction Date
+TXN000006,4434.0,invalid_date,44014.78,INR,Grocery,Credit Card,Success,Delhi,False,False,False,False,False,True
+TXN000044,2418.0,2026-05-30,39855.26,INR,Electronics,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN000046,,2026-04-03,99889.27,INR,Healthcare,Credit Card,Pending,Mumbai,True,False,False,False,False,False
+TXN000049,,2026-10-09,15995.86,INR,Electronics,Debit Card,Failed,Delhi,True,False,False,False,False,False
+TXN000085,,2026-04-08,93314.22,INR,Retail,UPI,Success,Pune,True,False,False,False,False,False
+TXN000092,,2026-04-03,75910.54,INR,Electronics,UPI,Success,Pune,True,False,False,False,False,False
+TXN000094,,2026-08-20,36499.27,INR,Retail,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN000100,1559.0,2026-03-08,86196.33,INR,Electronics,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN000116,3274.0,2026-05-13,92646.52,INR,Electronics,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN000133,1362.0,2026-04-18,22028.46,inr,Electronics,Debit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN000143,2106.0,2026-03-09,31965.06,inr,Electronics,Debit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN000166,4256.0,2026-03-12,73375.73,INR,Grocery,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN000170,1090.0,2026-01-21,33248.08,INR,Grocery,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN000182,1609.0,2026-01-10,38552.75,inr,Grocery,Net Banking,Success,Jaipur,False,False,False,True,False,False
+TXN000190,2206.0,invalid_date,57291.71,INR,Travel,Credit Card,Success,Mumbai,False,False,False,False,False,True
+TXN000202,,2026-04-28,17298.57,INR,Healthcare,Credit Card,Failed,Pune,True,False,False,False,False,False
+TXN000229,3187.0,invalid_date,19378.15,INR,Travel,Debit Card,Failed,Jaipur,False,False,False,False,False,True
+TXN000237,3653.0,2026-08-06,-500.0,INR,Healthcare,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN000254,,2026-01-19,80422.97,INR,Electronics,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN000267,2788.0,2026-02-19,32855.3,INR,Healthcare,Unknown,Pending,Delhi,False,False,False,False,True,False
+TXN000300,1086.0,2026-03-12,-500.0,INR,Electronics,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN000303,1039.0,2026-09-17,72623.56,inr,Grocery,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN000312,3688.0,2026-01-13,25166.2,inr,Healthcare,Net Banking,Success,Bengaluru,False,False,False,True,False,False
+TXN000329,1565.0,2026-06-18,-500.0,INR,Grocery,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN000349,,2026-05-22,66651.25,INR,Electronics,UPI,Success,Delhi,True,False,False,False,False,False
+TXN000353,,2026-11-16,65809.86,INR,Electronics,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN000358,4566.0,2026-07-13,-500.0,INR,Travel,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN000385,,2026-02-19,23874.85,INR,Healthcare,UPI,Success,Delhi,True,False,False,False,False,False
+TXN000452,4699.0,2026-08-14,57488.77,INR,Grocery,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN000461,3893.0,2026-03-28,-500.0,INR,Travel,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN000465,1026.0,2026-04-18,-500.0,INR,Grocery,UPI,Success,Delhi,False,False,True,False,False,False
+TXN000494,,2026-11-23,32409.58,INR,Electronics,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN000503,4850.0,2026-04-13,-500.0,INR,Electronics,UPI,Success,Pune,False,False,True,False,False,False
+TXN000523,1769.0,2026-10-01,42999.4,INR,Grocery,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN000539,3161.0,2026-03-24,-500.0,INR,Retail,UPI,Success,Jaipur,False,False,True,False,False,False
+TXN000541,,2026-12-04,96185.39,INR,Electronics,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN000544,,2026-01-21,60029.15,INR,Healthcare,UPI,Success,Pune,True,False,False,False,False,False
+TXN000545,4323.0,invalid_date,55109.08,INR,Retail,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN000566,,2026-11-24,24787.22,INR,Electronics,UPI,Success,Bengaluru,True,False,False,False,False,False
+TXN000585,2616.0,2026-11-16,71699.63,inr,Travel,UPI,Success,Bengaluru,False,False,False,True,False,False
+TXN000588,,2026-05-04,29532.65,INR,Travel,Credit Card,Failed,Delhi,True,False,False,False,False,False
+TXN000625,3416.0,2026-10-27,1138.77,INR,Travel,Unknown,Success,Pune,False,False,False,False,True,False
+TXN000669,4675.0,2026-01-30,-500.0,INR,Retail,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN000681,3893.0,2026-10-18,-500.0,INR,Retail,UPI,Success,Jaipur,False,False,True,False,False,False
+TXN000719,1942.0,2026-12-01,-500.0,INR,Healthcare,UPI,Success,Mumbai,False,False,True,False,False,False
+TXN000723,,2026-09-01,6949.16,INR,Healthcare,Net Banking,Success,Jaipur,True,False,False,False,False,False
+TXN000724,1478.0,2026-05-24,-500.0,INR,Travel,Debit Card,Success,Mumbai,False,False,True,False,False,False
+TXN000732,2674.0,2026-05-29,-500.0,INR,Electronics,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN000736,3684.0,2026-09-06,95234.45,inr,Travel,Credit Card,Failed,Bengaluru,False,False,False,True,False,False
+TXN000758,2533.0,2026-06-06,49371.61,INR,Grocery,Unknown,Failed,Jaipur,False,False,False,False,True,False
+TXN000761,1703.0,invalid_date,8093.94,INR,Electronics,UPI,Success,Jaipur,False,False,False,False,False,True
+TXN000777,,2026-10-30,70811.75,INR,Travel,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN000786,,2025-12-26,73782.86,INR,Electronics,Credit Card,Success,Pune,True,False,False,False,False,False
+TXN000791,,2026-11-12,82017.0,INR,Grocery,UPI,Success,Bengaluru,True,False,False,False,False,False
+TXN000815,4111.0,2026-01-27,52410.35,inr,Healthcare,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN000847,1625.0,invalid_date,94140.26,INR,Grocery,UPI,Success,Delhi,False,False,False,False,False,True
+TXN000850,3423.0,2026-07-17,78555.22,INR,Travel,Unknown,Failed,Delhi,False,False,False,False,True,False
+TXN000855,,2026-11-16,4429.89,INR,Travel,Credit Card,Success,Pune,True,False,False,False,False,False
+TXN000858,1228.0,invalid_date,51420.48,INR,Retail,UPI,Success,Jaipur,False,False,False,False,False,True
+TXN000864,4088.0,invalid_date,-500.0,INR,Healthcare,Net Banking,Success,Delhi,False,False,True,False,False,True
+TXN000887,1212.0,invalid_date,26130.87,INR,Travel,Credit Card,Success,Pune,False,False,False,False,False,True
+TXN000899,1280.0,2026-11-05,52964.7,inr,Grocery,Debit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN000910,1366.0,2026-07-28,-500.0,INR,Grocery,Credit Card,Pending,Delhi,False,False,True,False,False,False
+TXN000930,3312.0,2026-06-24,4689.11,inr,Electronics,Credit Card,Success,Delhi,False,False,False,True,False,False
+TXN000935,2770.0,2025-12-28,26826.52,INR,Grocery,Unknown,Failed,Jaipur,False,False,False,False,True,False
+TXN000978,3289.0,2026-05-29,34560.69,INR,Grocery,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN001014,2257.0,2026-02-20,62647.62,inr,Electronics,Credit Card,Pending,Delhi,False,False,False,True,False,False
+TXN001033,3923.0,2026-05-20,-500.0,INR,Grocery,Credit Card,Success,Mumbai,False,False,True,False,False,False
+TXN001047,,2026-11-12,39335.91,INR,Retail,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN001053,,2026-07-24,84921.66,INR,Grocery,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN001060,,2026-05-09,88691.91,INR,Grocery,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN001088,4961.0,2026-07-14,24226.69,INR,Travel,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN001101,2918.0,2026-12-14,-500.0,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN001106,,2026-03-21,96677.64,INR,Travel,UPI,Failed,Pune,True,False,False,False,False,False
+TXN001111,,invalid_date,8575.3,INR,Travel,Debit Card,Success,Pune,True,False,False,False,False,True
+TXN001116,2960.0,invalid_date,76290.82,INR,Grocery,UPI,Success,Pune,False,False,False,False,False,True
+TXN001120,2973.0,2026-03-09,141.65,inr,Electronics,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN001154,,2026-05-23,28374.95,INR,Electronics,Debit Card,Success,Jaipur,True,False,False,False,False,False
+TXN001155,2219.0,invalid_date,42309.46,INR,Grocery,Debit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN001185,,2026-02-26,19922.24,INR,Healthcare,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN001206,4613.0,invalid_date,67767.73,INR,Healthcare,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN001218,,2026-10-05,69592.21,INR,Grocery,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN001230,2152.0,invalid_date,43431.56,INR,Healthcare,Debit Card,Success,Pune,False,False,False,False,False,True
+TXN001231,,2026-03-25,90802.52,INR,Grocery,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN001235,,2026-01-30,35273.07,INR,Healthcare,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN001274,,2026-01-09,2679.12,INR,Healthcare,Credit Card,Failed,Jaipur,True,False,False,False,False,False
+TXN001284,4203.0,2026-01-17,8755.26,INR,Travel,Unknown,Success,Pune,False,False,False,False,True,False
+TXN001285,2527.0,2026-02-15,83879.14,inr,Travel,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN001330,2367.0,2026-01-09,-500.0,INR,Retail,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN001347,4422.0,2026-04-01,95475.02,inr,Grocery,Net Banking,Success,Jaipur,False,False,False,True,False,False
+TXN001359,1412.0,2026-08-08,50845.79,INR,Electronics,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN001366,,2026-11-16,35965.38,INR,Retail,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN001371,,2026-09-04,88128.42,INR,Travel,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN001373,2798.0,2026-03-31,97335.86,inr,Electronics,Credit Card,Success,Mumbai,False,False,False,True,False,False
+TXN001379,3012.0,invalid_date,29209.88,INR,Grocery,Net Banking,Success,Pune,False,False,False,False,False,True
+TXN001397,3479.0,2026-09-03,-500.0,INR,Grocery,Net Banking,Success,Mumbai,False,False,True,False,False,False
+TXN001399,1100.0,2026-11-15,55731.02,inr,Retail,UPI,Success,Delhi,False,False,False,True,False,False
+TXN001415,,2026-03-25,53475.16,INR,Retail,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN001416,,2026-04-21,15832.54,INR,Electronics,Credit Card,Failed,Jaipur,True,False,False,False,False,False
+TXN001424,3698.0,2026-08-29,78307.49,INR,Travel,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN001470,1242.0,2026-08-25,-500.0,INR,Electronics,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN001490,3032.0,2026-12-10,-500.0,INR,Retail,Credit Card,Success,Jaipur,False,False,True,False,False,False
+TXN001501,3118.0,2026-11-13,-500.0,INR,Grocery,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN001541,2902.0,2026-05-25,89241.39,inr,Healthcare,Debit Card,Success,Jaipur,False,False,False,True,False,False
+TXN001552,,2026-10-20,24104.43,INR,Electronics,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN001564,,2026-11-21,94436.54,INR,Travel,UPI,Success,Bengaluru,True,False,False,False,False,False
+TXN001589,4447.0,2026-04-23,86398.47,inr,Electronics,Credit Card,Success,Mumbai,False,False,False,True,False,False
+TXN001608,,2026-09-08,22189.34,INR,Electronics,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN001623,4696.0,2026-09-12,386.84,inr,Retail,Net Banking,Failed,Bengaluru,False,False,False,True,False,False
+TXN001641,3886.0,2026-10-20,-500.0,INR,Retail,Debit Card,Success,Pune,False,False,True,False,False,False
+TXN001684,4184.0,2026-03-04,82465.98,INR,Healthcare,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN001689,4757.0,2026-03-19,-500.0,INR,Travel,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN001697,,2025-12-25,34357.77,INR,Retail,Credit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN001712,,2026-06-27,85649.24,INR,Electronics,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN001714,3933.0,2026-12-03,-500.0,INR,Healthcare,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN001719,2652.0,2026-03-16,62558.96,INR,Grocery,Unknown,Failed,Delhi,False,False,False,False,True,False
+TXN001723,,2026-03-12,41897.47,INR,Grocery,Debit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN001759,,2026-10-18,41424.66,INR,Electronics,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN001760,,2026-07-14,24411.19,INR,Healthcare,Credit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN001775,4075.0,2026-10-02,51687.3,inr,Travel,Debit Card,Success,Delhi,False,False,False,True,False,False
+TXN001781,1187.0,2026-01-15,-500.0,INR,Electronics,Credit Card,Success,Delhi,False,False,True,False,False,False
+TXN001789,,2026-05-20,75849.75,INR,Retail,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN001791,3336.0,invalid_date,37542.83,INR,Retail,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN001797,,2025-12-22,77292.03,INR,Retail,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN001809,1359.0,invalid_date,42494.09,INR,Healthcare,UPI,Success,Pune,False,False,False,False,False,True
+TXN001811,1978.0,2026-12-17,16876.83,inr,Travel,Debit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN001817,1936.0,2025-12-26,63455.17,INR,Grocery,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN001827,1420.0,2026-08-20,1596.06,inr,Travel,Net Banking,Success,Pune,False,False,False,True,False,False
+TXN001860,,2026-05-27,11323.28,INR,Retail,Credit Card,Success,Pune,True,False,False,False,False,False
+TXN001865,,2026-08-13,52892.14,INR,Travel,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN001873,3413.0,2026-06-07,43846.57,INR,Retail,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN001927,2438.0,invalid_date,26125.69,INR,Healthcare,UPI,Success,Pune,False,False,False,False,False,True
+TXN001940,,2026-10-19,27155.46,INR,Healthcare,Credit Card,Success,Pune,True,False,False,False,False,False
+TXN001973,3727.0,invalid_date,24951.08,INR,Electronics,Credit Card,Pending,Pune,False,False,False,False,False,True
+TXN001974,2365.0,2026-04-13,95126.87,inr,Healthcare,UPI,Success,Mumbai,False,False,False,True,False,False
+TXN001978,2369.0,invalid_date,19756.13,INR,Retail,UPI,Success,Delhi,False,False,False,False,False,True
+TXN001985,3549.0,2026-06-25,-500.0,INR,Grocery,Credit Card,Failed,Bengaluru,False,False,True,False,False,False
+TXN002005,4191.0,invalid_date,89027.24,INR,Healthcare,Net Banking,Success,Delhi,False,False,False,False,False,True
+TXN002011,2986.0,2026-06-02,7453.83,INR,Electronics,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN002044,3998.0,2026-09-09,-500.0,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN002056,2465.0,invalid_date,38344.2,INR,Electronics,UPI,Success,Mumbai,False,False,False,False,False,True
+TXN002059,2576.0,2026-07-21,58443.79,inr,Retail,UPI,Success,Bengaluru,False,False,False,True,False,False
+TXN002065,3358.0,invalid_date,37739.17,INR,Electronics,Debit Card,Failed,Mumbai,False,False,False,False,False,True
+TXN002068,4628.0,2026-05-03,-500.0,INR,Grocery,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN002075,,2026-12-07,79686.07,INR,Grocery,Credit Card,Failed,Delhi,True,False,False,False,False,False
+TXN002091,4549.0,2026-01-28,-500.0,INR,Electronics,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN002114,,2026-12-12,53181.74,INR,Electronics,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN002138,1092.0,2026-08-19,-500.0,INR,Grocery,Credit Card,Success,Pune,False,False,True,False,False,False
+TXN002142,4500.0,2026-07-11,71316.78,inr,Retail,Net Banking,Success,Delhi,False,False,False,True,False,False
+TXN002201,,2026-02-08,37492.66,INR,Electronics,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN002271,2281.0,2026-04-25,86016.38,inr,Electronics,Net Banking,Success,Delhi,False,False,False,True,False,False
+TXN002286,4328.0,2026-10-31,91362.91,INR,Retail,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN002297,1669.0,invalid_date,68736.75,INR,Healthcare,UPI,Success,Pune,False,False,False,False,False,True
+TXN002311,2122.0,invalid_date,38743.6,INR,Retail,UPI,Success,Mumbai,False,False,False,False,False,True
+TXN002312,1270.0,2026-09-07,-500.0,INR,Electronics,Credit Card,Success,Jaipur,False,False,True,False,False,False
+TXN002317,,2026-08-20,86949.81,INR,Grocery,Debit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN002341,,2026-01-08,54727.01,INR,Electronics,UPI,Success,Delhi,True,False,False,False,False,False
+TXN002342,2577.0,2026-05-09,-500.0,INR,Healthcare,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN002388,4902.0,2026-06-05,12940.82,INR,Healthcare,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN002396,,2026-04-05,89833.76,INR,Grocery,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN002420,2674.0,2026-08-08,-500.0,INR,Retail,Credit Card,Success,Pune,False,False,True,False,False,False
+TXN002422,4031.0,2026-02-13,19860.66,inr,Healthcare,UPI,Success,Jaipur,False,False,False,True,False,False
+TXN002425,2394.0,2026-07-31,-500.0,INR,Travel,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN002426,3244.0,2026-08-31,18753.92,INR,Grocery,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN002428,,2026-12-08,16236.04,INR,Retail,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN002456,,2026-08-24,53894.61,INR,Electronics,Debit Card,Failed,Bengaluru,True,False,False,False,False,False
+TXN002508,3478.0,2026-05-07,-500.0,INR,Retail,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN002522,1176.0,2026-04-16,35244.65,INR,Retail,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN002528,4794.0,2026-03-02,77151.66,inr,Retail,Credit Card,Failed,Jaipur,False,False,False,True,False,False
+TXN002537,2304.0,2026-05-14,50799.71,INR,Electronics,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN002547,4179.0,invalid_date,53241.65,INR,Travel,Debit Card,Success,Jaipur,False,False,False,False,False,True
+TXN002554,1772.0,2026-07-20,-500.0,INR,Retail,Credit Card,Success,Mumbai,False,False,True,False,False,False
+TXN002556,1413.0,2026-01-25,-500.0,INR,Electronics,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN002568,,2026-12-03,63424.66,INR,Travel,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN002573,3922.0,invalid_date,7658.38,INR,Electronics,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN002575,,2026-03-13,970.6,INR,Grocery,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN002584,,2026-05-19,79085.88,INR,Grocery,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN002596,1664.0,2026-11-07,88806.86,INR,Electronics,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN002598,3892.0,2026-08-26,-500.0,INR,Grocery,UPI,Failed,Delhi,False,False,True,False,False,False
+TXN002616,3675.0,2025-12-19,80912.36,inr,Travel,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN002634,3250.0,2026-04-12,57739.75,INR,Healthcare,Unknown,Pending,Pune,False,False,False,False,True,False
+TXN002637,2342.0,2026-03-19,-500.0,INR,Retail,Net Banking,Success,Delhi,False,False,True,False,False,False
+TXN002660,,2026-08-12,55148.37,INR,Retail,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN002673,,2026-07-16,-500.0,INR,Electronics,Net Banking,Success,Jaipur,True,False,True,False,False,False
+TXN002680,2497.0,2026-11-21,-500.0,INR,Retail,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN002704,,2026-01-03,64265.54,INR,Travel,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN002732,3089.0,invalid_date,43872.38,INR,Retail,Net Banking,Failed,Delhi,False,False,False,False,False,True
+TXN002755,,2026-02-03,42506.23,INR,Travel,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN002767,,2026-06-27,72782.95,INR,Retail,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN002833,,2026-03-18,9102.81,INR,Travel,Credit Card,Failed,Bengaluru,True,False,False,False,False,False
+TXN002834,3182.0,2026-10-15,69348.39,INR,Travel,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN002838,,2026-05-14,71904.2,INR,Travel,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN002841,2751.0,2026-08-08,87635.09,INR,Travel,Unknown,Success,Pune,False,False,False,False,True,False
+TXN002850,2446.0,2026-07-27,70348.22,inr,Healthcare,Debit Card,Success,Delhi,False,False,False,True,False,False
+TXN002857,,2026-04-04,19767.41,INR,Grocery,Debit Card,Success,Jaipur,True,False,False,False,False,False
+TXN002864,3448.0,2026-07-06,50045.75,inr,Grocery,Net Banking,Success,Pune,False,False,False,True,False,False
+TXN002872,4902.0,invalid_date,4428.84,INR,Healthcare,Net Banking,Success,Jaipur,False,False,False,False,False,True
+TXN002876,3063.0,2026-04-06,12457.83,INR,Electronics,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN002899,4185.0,2026-07-18,95846.64,INR,Travel,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN002911,1448.0,2026-02-22,-500.0,INR,Electronics,UPI,Success,Mumbai,False,False,True,False,False,False
+TXN002920,2513.0,invalid_date,42873.9,INR,Grocery,Credit Card,Success,Pune,False,False,False,False,False,True
+TXN002922,,2026-06-26,39488.16,INR,Grocery,Credit Card,Success,Pune,True,False,False,False,False,False
+TXN002942,4746.0,2026-05-25,-500.0,INR,Grocery,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN002977,,2026-02-18,83904.39,INR,Travel,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN002981,3868.0,2026-09-18,-500.0,INR,Travel,Net Banking,Success,Delhi,False,False,True,False,False,False
+TXN002987,,2026-04-06,94500.92,INR,Healthcare,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN002988,4127.0,2026-11-10,-500.0,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN002992,,2026-08-20,94418.28,INR,Grocery,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN002996,3524.0,2026-08-16,-500.0,INR,Healthcare,Unknown,Success,Pune,False,False,True,False,True,False
+TXN002997,,2026-04-13,13619.03,INR,Retail,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN002998,,2026-08-12,47965.6,INR,Electronics,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN003018,1861.0,2026-01-01,71016.14,inr,Travel,Net Banking,Success,Mumbai,False,False,False,True,False,False
+TXN003028,,2026-08-26,72979.95,INR,Healthcare,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN003043,2312.0,2026-06-22,-500.0,INR,Travel,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN003076,3991.0,2026-01-27,-500.0,INR,Electronics,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN003115,,2026-07-01,12773.93,INR,Retail,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN003119,1094.0,invalid_date,39774.23,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,False,False,False,True
+TXN003126,4559.0,2026-11-24,-500.0,INR,Retail,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN003153,,2026-04-08,57456.27,INR,Grocery,Credit Card,Pending,Bengaluru,True,False,False,False,False,False
+TXN003158,4979.0,2026-10-09,21552.55,INR,Travel,Unknown,Failed,Jaipur,False,False,False,False,True,False
+TXN003166,,2026-02-04,67235.11,INR,Retail,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN003176,,2026-02-11,89348.04,INR,Electronics,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN003198,4247.0,invalid_date,21360.02,INR,Electronics,UPI,Pending,Delhi,False,False,False,False,False,True
+TXN003204,1560.0,2026-09-30,59351.52,inr,Grocery,Debit Card,Success,Mumbai,False,False,False,True,False,False
+TXN003220,2730.0,2026-05-09,81215.54,INR,Electronics,Unknown,Success,Pune,False,False,False,False,True,False
+TXN003265,3105.0,2026-06-06,66625.19,INR,Grocery,Unknown,Success,Pune,False,False,False,False,True,False
+TXN003277,1286.0,2026-06-18,-500.0,INR,Grocery,Credit Card,Success,Pune,False,False,True,False,False,False
+TXN003311,3053.0,invalid_date,89481.06,INR,Healthcare,Credit Card,Success,Mumbai,False,False,False,False,False,True
+TXN003313,,2026-03-22,3206.0,INR,Retail,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN003329,2570.0,2026-05-01,-500.0,INR,Retail,UPI,Pending,Mumbai,False,False,True,False,False,False
+TXN003337,3092.0,2026-02-02,82821.51,INR,Grocery,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN003428,,2026-05-28,23475.8,INR,Travel,Debit Card,Failed,Pune,True,False,False,False,False,False
+TXN003430,2205.0,invalid_date,59280.53,INR,Retail,Net Banking,Success,Bengaluru,False,False,False,False,False,True
+TXN003442,1097.0,2026-11-20,-500.0,INR,Grocery,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN003455,4273.0,2026-06-11,19865.78,inr,Electronics,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN003466,,2026-04-01,50417.32,INR,Healthcare,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN003467,3155.0,2026-03-01,-500.0,INR,Retail,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN003480,,2026-04-26,81089.42,INR,Electronics,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN003508,4247.0,invalid_date,24101.85,INR,Healthcare,Credit Card,Success,Mumbai,False,False,False,False,False,True
+TXN003517,1678.0,2026-09-23,92877.79,inr,Electronics,Debit Card,Pending,Delhi,False,False,False,True,False,False
+TXN003543,,2026-12-07,31482.06,INR,Travel,Debit Card,Failed,Mumbai,True,False,False,False,False,False
+TXN003565,,2026-08-31,41608.7,INR,Healthcare,UPI,Success,Delhi,True,False,False,False,False,False
+TXN003578,4425.0,invalid_date,26075.33,INR,Healthcare,Net Banking,Success,Pune,False,False,False,False,False,True
+TXN003593,4939.0,2026-02-13,-500.0,INR,Travel,Debit Card,Success,Pune,False,False,True,False,False,False
+TXN003625,4330.0,2026-05-19,-500.0,INR,Electronics,UPI,Success,Delhi,False,False,True,False,False,False
+TXN003632,3183.0,invalid_date,51746.1,INR,Healthcare,Net Banking,Success,Delhi,False,False,False,False,False,True
+TXN003658,4686.0,2026-05-14,49148.89,INR,Healthcare,Unknown,Success,Pune,False,False,False,False,True,False
+TXN003711,2439.0,2026-08-12,71908.33,inr,Electronics,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN003744,2759.0,invalid_date,72474.93,INR,Healthcare,Net Banking,Success,Delhi,False,False,False,False,False,True
+TXN003754,2076.0,2026-10-30,-500.0,INR,Healthcare,UPI,Success,Mumbai,False,False,True,False,False,False
+TXN003786,3215.0,2026-04-19,-500.0,INR,Grocery,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN003813,,2026-02-07,58681.56,INR,Grocery,Debit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN003826,4615.0,2026-07-13,87596.95,INR,Travel,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN003835,,2026-08-08,39071.96,INR,Electronics,Debit Card,Failed,Bengaluru,True,False,False,False,False,False
+TXN003836,,2026-01-01,8252.78,INR,Retail,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN003903,3037.0,invalid_date,78410.97,INR,Grocery,Net Banking,Success,Mumbai,False,False,False,False,False,True
+TXN003904,,2026-09-30,34513.32,INR,Electronics,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN003906,4052.0,2025-12-23,23968.38,inr,Electronics,Net Banking,Success,Mumbai,False,False,False,True,False,False
+TXN003915,4157.0,2026-02-14,43187.3,INR,Healthcare,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN003939,3890.0,2026-10-21,43782.43,INR,Retail,Unknown,Success,Pune,False,False,False,False,True,False
+TXN003954,2855.0,2026-11-07,96977.95,INR,Retail,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN003963,3626.0,2026-02-08,-500.0,INR,Grocery,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN003965,1799.0,2026-08-18,-500.0,INR,Grocery,UPI,Success,Pune,False,False,True,False,False,False
+TXN003993,1561.0,2026-09-23,14219.68,INR,Retail,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN004055,1023.0,2026-08-24,83638.21,inr,Retail,Net Banking,Success,Mumbai,False,False,False,True,False,False
+TXN004081,,2026-07-15,46724.45,INR,Travel,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN004083,4078.0,2026-08-29,-500.0,INR,Electronics,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN004085,3006.0,2026-02-24,-500.0,INR,Healthcare,Debit Card,Success,Mumbai,False,False,True,False,False,False
+TXN004102,4950.0,invalid_date,52067.52,INR,Travel,Net Banking,Success,Mumbai,False,False,False,False,False,True
+TXN004105,1311.0,invalid_date,73056.0,INR,Healthcare,Debit Card,Failed,Bengaluru,False,False,False,False,False,True
+TXN004120,1206.0,2026-06-29,85137.01,inr,Travel,Net Banking,Failed,Pune,False,False,False,True,False,False
+TXN004138,2035.0,2026-08-20,62562.58,inr,Retail,Credit Card,Failed,Pune,False,False,False,True,False,False
+TXN004139,4523.0,2026-04-02,31635.23,inr,Grocery,UPI,Success,Pune,False,False,False,True,False,False
+TXN004162,2567.0,2026-01-17,86596.35,INR,Healthcare,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN004204,1523.0,2025-12-21,-500.0,INR,Healthcare,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN004217,,2026-02-20,98141.4,INR,Electronics,Net Banking,Failed,Jaipur,True,False,False,False,False,False
+TXN004240,1960.0,2026-08-16,-500.0,INR,Healthcare,UPI,Success,Bengaluru,False,False,True,False,False,False
+TXN004256,2311.0,2026-11-16,21012.19,INR,Healthcare,Unknown,Success,Pune,False,False,False,False,True,False
+TXN004281,2915.0,invalid_date,94979.54,INR,Electronics,Net Banking,Success,Pune,False,False,False,False,False,True
+TXN004294,1377.0,2026-07-23,8337.31,inr,Electronics,Net Banking,Success,Pune,False,False,False,True,False,False
+TXN004313,,2026-10-31,25477.37,INR,Grocery,Debit Card,Success,Jaipur,True,False,False,False,False,False
+TXN004316,,2026-10-21,94129.13,INR,Electronics,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN004338,,2026-07-01,-500.0,INR,Healthcare,Net Banking,Success,Delhi,True,False,True,False,False,False
+TXN004360,,2026-09-01,7081.05,INR,Retail,UPI,Failed,Delhi,True,False,False,False,False,False
+TXN004367,1664.0,2026-08-24,70245.48,inr,Electronics,Credit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN004368,1568.0,2026-09-06,81678.04,INR,Retail,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN004382,1460.0,invalid_date,41945.71,INR,Healthcare,UPI,Failed,Pune,False,False,False,False,False,True
+TXN004405,2044.0,2026-01-19,-500.0,INR,Grocery,Credit Card,Pending,Delhi,False,False,True,False,False,False
+TXN004457,3364.0,2026-02-27,20536.62,inr,Travel,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN004487,,2026-05-08,64344.77,INR,Retail,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN004510,,2026-02-22,7416.99,INR,Healthcare,UPI,Success,Pune,True,False,False,False,False,False
+TXN004513,1491.0,2026-09-17,25103.63,inr,Retail,Debit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN004535,,2026-02-08,91739.85,INR,Grocery,Credit Card,Failed,Jaipur,True,False,False,False,False,False
+TXN004554,3224.0,invalid_date,10398.55,INR,Electronics,Debit Card,Success,Pune,False,False,False,False,False,True
+TXN004563,,2026-02-08,5828.01,INR,Travel,Net Banking,Failed,Bengaluru,True,False,False,False,False,False
+TXN004591,3776.0,2026-04-08,-500.0,INR,Grocery,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN004630,2408.0,invalid_date,66154.94,INR,Travel,Debit Card,Success,Jaipur,False,False,False,False,False,True
+TXN004642,,2026-10-27,14688.56,INR,Retail,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN004656,,2026-03-07,81994.78,INR,Travel,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN004682,1681.0,2026-10-18,2875.63,INR,Travel,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN004683,3789.0,2026-05-25,-500.0,INR,Grocery,Credit Card,Success,Jaipur,False,False,True,False,False,False
+TXN004690,3894.0,2026-09-15,-500.0,INR,Retail,Credit Card,Success,Delhi,False,False,True,False,False,False
+TXN004706,,2026-08-19,12797.92,INR,Travel,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN004712,4182.0,2026-01-15,40482.6,INR,Electronics,Unknown,Pending,Mumbai,False,False,False,False,True,False
+TXN004749,,2026-11-02,83818.72,INR,Healthcare,Net Banking,Failed,Jaipur,True,False,False,False,False,False
+TXN004772,4049.0,2026-10-17,74463.29,inr,Retail,Credit Card,Success,Delhi,False,False,False,True,False,False
+TXN004783,,2026-06-01,66117.05,INR,Travel,Net Banking,Failed,Mumbai,True,False,False,False,False,False
+TXN004793,,2026-12-14,3612.02,INR,Healthcare,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN004810,4223.0,2026-09-24,-500.0,INR,Grocery,Debit Card,Success,Mumbai,False,False,True,False,False,False
+TXN004816,,2026-01-21,17530.65,INR,Grocery,UPI,Success,Bengaluru,True,False,False,False,False,False
+TXN004823,4634.0,2026-02-06,53424.85,inr,Retail,Credit Card,Success,Jaipur,False,False,False,True,False,False
+TXN004829,,2025-12-20,45561.24,INR,Travel,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN004848,1387.0,2026-04-17,39042.98,INR,Retail,Unknown,Success,Pune,False,False,False,False,True,False
+TXN004866,,2026-08-11,42410.67,INR,Retail,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN004869,,2026-06-05,16700.4,INR,Electronics,Unknown,Failed,Pune,True,False,False,False,True,False
+TXN004871,1761.0,2026-09-23,4493.38,INR,Electronics,Unknown,Success,Pune,False,False,False,False,True,False
+TXN004874,3350.0,2026-10-03,25048.6,INR,Travel,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN004893,1232.0,2026-06-01,-500.0,INR,Grocery,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN004909,,2026-12-17,31954.85,INR,Travel,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN004911,4786.0,2025-12-27,-500.0,INR,Grocery,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN004938,3365.0,2026-01-13,27350.08,inr,Healthcare,Credit Card,Success,Jaipur,False,False,False,True,False,False
+TXN004966,,2026-12-10,1106.29,INR,Retail,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN004967,1903.0,invalid_date,37406.79,INR,Grocery,Credit Card,Success,Delhi,False,False,False,False,False,True
+TXN004989,,2026-01-16,34016.29,INR,Travel,Credit Card,Pending,Mumbai,True,False,False,False,False,False
+TXN004993,,2026-10-26,37013.93,INR,Grocery,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN005004,3732.0,2026-08-23,3761.87,INR,Electronics,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN005007,2989.0,2026-09-14,39639.27,inr,Electronics,UPI,Success,Bengaluru,False,False,False,True,False,False
+TXN005012,,2026-01-08,50967.36,INR,Healthcare,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN005023,3730.0,2026-09-01,-500.0,INR,Travel,Credit Card,Success,Mumbai,False,False,True,False,False,False
+TXN005024,2679.0,2026-10-01,99643.86,inr,Grocery,Net Banking,Pending,Delhi,False,False,False,True,False,False
+TXN005058,,2026-06-01,38869.43,INR,Travel,Credit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN005102,,2026-12-13,77126.2,INR,Grocery,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN005133,2906.0,2026-01-03,48412.06,INR,Healthcare,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN005147,2902.0,2025-12-20,-500.0,INR,Healthcare,UPI,Success,Bengaluru,False,False,True,False,False,False
+TXN005171,3407.0,2025-12-19,50421.81,inr,Healthcare,Debit Card,Success,Delhi,False,False,False,True,False,False
+TXN005177,,2026-04-30,8981.08,INR,Travel,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN005205,3089.0,2026-03-16,-500.0,INR,Grocery,Net Banking,Success,Mumbai,False,False,True,False,False,False
+TXN005230,,2026-03-18,36175.88,INR,Grocery,Net Banking,Success,Mumbai,True,False,False,False,False,False
+TXN005233,2199.0,2026-11-12,-500.0,INR,Retail,Credit Card,Success,Pune,False,False,True,False,False,False
+TXN005251,1596.0,2026-08-01,-500.0,INR,Retail,Net Banking,Failed,Mumbai,False,False,True,False,False,False
+TXN005255,2381.0,2026-02-18,-500.0,INR,Electronics,Credit Card,Success,Pune,False,False,True,False,False,False
+TXN005271,1739.0,2026-01-21,-500.0,INR,Retail,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN005279,,2026-08-08,4727.32,INR,Retail,Debit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN005299,1679.0,2026-05-23,58351.45,INR,Electronics,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN005350,3327.0,2026-12-17,82864.41,INR,Healthcare,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN005358,,2026-09-24,65966.13,INR,Healthcare,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN005377,,invalid_date,56592.35,inr,Travel,Debit Card,Success,Bengaluru,True,False,False,True,False,True
+TXN005378,2020.0,2026-08-13,-500.0,INR,Electronics,Credit Card,Failed,Jaipur,False,False,True,False,False,False
+TXN005379,2943.0,2026-03-22,52222.02,INR,Healthcare,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN005393,4204.0,2026-03-04,-500.0,INR,Retail,Net Banking,Success,Delhi,False,False,True,False,False,False
+TXN005410,,2026-10-16,26772.05,INR,Electronics,UPI,Success,Pune,True,False,False,False,False,False
+TXN005445,2006.0,invalid_date,54523.55,INR,Electronics,Debit Card,Failed,Bengaluru,False,False,False,False,False,True
+TXN005503,1140.0,invalid_date,17186.82,INR,Electronics,Debit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN005517,3102.0,2026-02-10,6246.54,INR,Electronics,Unknown,Success,Pune,False,False,False,False,True,False
+TXN005524,4676.0,2026-01-14,-500.0,INR,Travel,Net Banking,Pending,Jaipur,False,False,True,False,False,False
+TXN005542,1647.0,invalid_date,47396.36,INR,Electronics,Debit Card,Success,Pune,False,False,False,False,False,True
+TXN005545,1875.0,invalid_date,24389.64,INR,Travel,Net Banking,Success,Bengaluru,False,False,False,False,False,True
+TXN005546,4549.0,2026-07-23,-500.0,INR,Healthcare,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN005554,3594.0,2026-09-01,3230.97,INR,Travel,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN005574,3747.0,2026-02-25,40127.02,inr,Grocery,Debit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN005582,4343.0,2026-07-24,41586.12,inr,Electronics,UPI,Success,Mumbai,False,False,False,True,False,False
+TXN005599,4012.0,2026-09-03,-500.0,INR,Retail,UPI,Success,Mumbai,False,False,True,False,False,False
+TXN005621,1087.0,invalid_date,48667.64,INR,Healthcare,Credit Card,Success,Mumbai,False,False,False,False,False,True
+TXN005623,1804.0,2026-11-25,90775.65,inr,Travel,UPI,Success,Bengaluru,False,False,False,True,False,False
+TXN005624,4492.0,2026-05-26,57852.9,INR,Electronics,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN005640,,2026-03-14,31007.95,INR,Grocery,Debit Card,Pending,Delhi,True,False,False,False,False,False
+TXN005644,3716.0,2026-10-23,97707.03,INR,Retail,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN005667,1808.0,2026-11-28,29566.19,INR,Electronics,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN005671,,2026-06-02,19673.66,INR,Electronics,Credit Card,Failed,Mumbai,True,False,False,False,False,False
+TXN005685,,2026-07-20,69817.51,INR,Travel,Credit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN005689,4033.0,invalid_date,48100.41,INR,Electronics,Credit Card,Success,Delhi,False,False,False,False,False,True
+TXN005713,2854.0,2026-06-21,-500.0,INR,Retail,Net Banking,Success,Mumbai,False,False,True,False,False,False
+TXN005733,4370.0,2026-01-21,70968.64,INR,Healthcare,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN005746,1081.0,2026-06-05,51697.72,inr,Grocery,Net Banking,Success,Bengaluru,False,False,False,True,False,False
+TXN005787,3581.0,2026-12-02,-500.0,INR,Retail,UPI,Success,Jaipur,False,False,True,False,False,False
+TXN005794,4898.0,invalid_date,96881.18,INR,Electronics,Debit Card,Success,Pune,False,False,False,False,False,True
+TXN005796,,2026-07-26,55959.13,INR,Retail,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN005842,,2026-08-15,63566.54,INR,Grocery,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN005857,2899.0,2026-12-11,63114.55,inr,Retail,Debit Card,Success,Jaipur,False,False,False,True,False,False
+TXN005904,4106.0,2026-10-21,47753.89,inr,Healthcare,Net Banking,Success,Mumbai,False,False,False,True,False,False
+TXN005908,,2026-11-09,2463.77,INR,Travel,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN005910,3071.0,2026-11-15,-500.0,INR,Electronics,UPI,Success,Pune,False,False,True,False,False,False
+TXN005911,1785.0,2026-09-13,71065.85,INR,Retail,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN005941,2021.0,invalid_date,66001.3,INR,Grocery,Debit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN005960,4500.0,2026-11-21,98765.29,INR,Retail,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN005981,,2026-02-03,33849.89,INR,Electronics,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN005985,1560.0,2026-05-10,71174.97,inr,Healthcare,UPI,Success,Delhi,False,False,False,True,False,False
+TXN005988,,2026-06-08,99887.28,INR,Grocery,Credit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN006041,2593.0,2026-04-14,96469.56,inr,Grocery,UPI,Success,Bengaluru,False,False,False,True,False,False
+TXN006073,3870.0,2026-04-05,87200.35,inr,Grocery,UPI,Success,Mumbai,False,False,False,True,False,False
+TXN006079,,2026-04-26,22863.77,INR,Healthcare,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN006114,,2026-12-04,42564.08,INR,Retail,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN006122,,2026-07-27,55082.51,INR,Healthcare,Debit Card,Pending,Pune,True,False,False,False,False,False
+TXN006142,1065.0,2026-11-08,29315.91,INR,Healthcare,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN006150,4476.0,invalid_date,69098.35,INR,Travel,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN006160,2069.0,2026-12-01,26607.72,inr,Electronics,Credit Card,Success,Bengaluru,False,False,False,True,False,False
+TXN006163,,2026-01-20,25075.89,INR,Healthcare,UPI,Pending,Pune,True,False,False,False,False,False
+TXN006171,,2026-10-19,7275.34,INR,Healthcare,Net Banking,Success,Jaipur,True,False,False,False,False,False
+TXN006181,2562.0,2026-06-17,22805.64,inr,Electronics,UPI,Success,Mumbai,False,False,False,True,False,False
+TXN006192,1189.0,invalid_date,11817.22,INR,Retail,Net Banking,Success,Jaipur,False,False,False,False,False,True
+TXN006242,1648.0,invalid_date,7947.84,INR,Healthcare,Net Banking,Success,Pune,False,False,False,False,False,True
+TXN006254,3166.0,invalid_date,20078.52,INR,Grocery,Debit Card,Success,Pune,False,False,False,False,False,True
+TXN006257,3497.0,2026-11-28,-500.0,INR,Healthcare,UPI,Success,Bengaluru,False,False,True,False,False,False
+TXN006263,1935.0,2025-12-23,-500.0,INR,Grocery,Net Banking,Success,Mumbai,False,False,True,False,False,False
+TXN006265,3159.0,invalid_date,6291.9,INR,Grocery,UPI,Success,Delhi,False,False,False,False,False,True
+TXN006267,,2026-09-27,56165.62,INR,Retail,Debit Card,Success,Jaipur,True,False,False,False,False,False
+TXN006271,,2026-11-22,31976.22,INR,Healthcare,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN006291,2623.0,invalid_date,83501.79,INR,Grocery,Credit Card,Success,Jaipur,False,False,False,False,False,True
+TXN006294,3940.0,2026-09-09,55205.61,inr,Electronics,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN006298,,2026-06-25,87626.33,INR,Electronics,UPI,Success,Delhi,True,False,False,False,False,False
+TXN006348,4938.0,invalid_date,5819.09,INR,Electronics,UPI,Success,Pune,False,False,False,False,False,True
+TXN006350,3712.0,invalid_date,96699.16,INR,Grocery,UPI,Success,Bengaluru,False,False,False,False,False,True
+TXN006357,,2026-05-29,51923.67,INR,Healthcare,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN006360,,2026-08-31,10807.93,INR,Electronics,Net Banking,Success,Jaipur,True,False,False,False,False,False
+TXN006386,3213.0,2026-07-08,-500.0,INR,Grocery,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN006389,1864.0,2026-09-16,16911.44,INR,Travel,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN006393,2027.0,2026-01-01,70286.61,inr,Retail,Net Banking,Success,Delhi,False,False,False,True,False,False
+TXN006394,,2026-07-17,42851.72,INR,Retail,Debit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN006397,,2026-03-07,83864.82,INR,Electronics,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN006425,4882.0,2026-06-12,7814.52,INR,Travel,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN006428,,2026-06-15,15968.26,INR,Grocery,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN006442,2096.0,2026-09-29,27454.54,inr,Healthcare,Credit Card,Failed,Pune,False,False,False,True,False,False
+TXN006446,,2026-10-07,2662.53,INR,Retail,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN006456,,2026-05-04,2228.1,INR,Grocery,Debit Card,Failed,Mumbai,True,False,False,False,False,False
+TXN006483,4784.0,2026-02-19,12480.78,INR,Electronics,Unknown,Pending,Jaipur,False,False,False,False,True,False
+TXN006489,1528.0,invalid_date,23396.03,INR,Healthcare,Credit Card,Success,Mumbai,False,False,False,False,False,True
+TXN006498,4517.0,2026-09-06,-500.0,INR,Electronics,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN006531,1255.0,2026-10-11,57809.31,INR,Healthcare,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN006573,1121.0,2026-02-19,32320.28,INR,Travel,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN006594,4025.0,2026-07-27,-500.0,INR,Grocery,Debit Card,Failed,Bengaluru,False,False,True,False,False,False
+TXN006619,2282.0,2026-04-14,28740.6,INR,Healthcare,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN006621,1464.0,2026-07-02,-500.0,INR,Electronics,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN006630,2167.0,2026-01-07,-500.0,INR,Retail,Net Banking,Failed,Bengaluru,False,False,True,False,False,False
+TXN006695,,2026-11-07,30748.87,INR,Grocery,Debit Card,Pending,Jaipur,True,False,False,False,False,False
+TXN006721,4447.0,2026-12-09,9554.93,INR,Grocery,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN006729,,2026-02-04,70047.56,INR,Travel,UPI,Success,Bengaluru,True,False,False,False,False,False
+TXN006751,3903.0,invalid_date,85999.42,INR,Grocery,Debit Card,Failed,Mumbai,False,False,False,False,False,True
+TXN006763,1554.0,2026-07-17,7020.77,INR,Retail,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN006782,1553.0,2026-09-18,-500.0,INR,Retail,Debit Card,Success,Pune,False,False,True,False,False,False
+TXN006785,1962.0,2026-06-30,63909.59,INR,Retail,Unknown,Failed,Mumbai,False,False,False,False,True,False
+TXN006794,1299.0,2026-07-23,-500.0,INR,Travel,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN006815,,2026-05-13,48670.97,inr,Electronics,UPI,Success,Delhi,True,False,False,True,False,False
+TXN006816,2006.0,2026-02-11,-500.0,INR,Travel,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN006851,2411.0,invalid_date,12706.01,INR,Grocery,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN006865,,2026-05-16,36668.67,INR,Grocery,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN006889,1407.0,2026-05-08,79610.89,INR,Travel,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN006906,,2026-09-28,71503.74,INR,Healthcare,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN006968,3251.0,2026-05-06,-500.0,INR,Healthcare,Debit Card,Success,Jaipur,False,False,True,False,False,False
+TXN006971,1796.0,2026-10-05,-500.0,INR,Retail,UPI,Success,Pune,False,False,True,False,False,False
+TXN006994,,2026-04-20,36291.05,INR,Retail,Credit Card,Success,Mumbai,True,False,False,False,False,False
+TXN007012,3268.0,2026-07-02,5373.06,inr,Healthcare,Net Banking,Success,Bengaluru,False,False,False,True,False,False
+TXN007015,2717.0,2026-01-03,-500.0,INR,Grocery,Credit Card,Success,Mumbai,False,False,True,False,False,False
+TXN007018,3725.0,invalid_date,91447.51,INR,Travel,Unknown,Success,Jaipur,False,False,False,False,True,True
+TXN007050,,2026-10-30,70363.52,INR,Travel,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN007053,,2026-10-03,9034.66,INR,Grocery,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN007076,3368.0,2026-06-10,99494.32,inr,Electronics,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN007081,2365.0,2025-12-23,90206.3,inr,Electronics,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN007099,1977.0,2026-12-12,86572.48,inr,Grocery,Net Banking,Success,Delhi,False,False,False,True,False,False
+TXN007113,4757.0,invalid_date,73459.26,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,False,False,False,True
+TXN007117,,2026-06-19,38253.46,INR,Grocery,Credit Card,Success,Delhi,True,False,False,False,False,False
+TXN007136,2931.0,2026-11-18,-500.0,INR,Grocery,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN007164,4168.0,invalid_date,71953.84,INR,Healthcare,Debit Card,Success,Jaipur,False,False,False,False,False,True
+TXN007170,4660.0,2026-03-12,-500.0,INR,Travel,Credit Card,Success,Pune,False,False,True,False,False,False
+TXN007175,1456.0,invalid_date,95067.29,INR,Healthcare,Credit Card,Success,Jaipur,False,False,False,False,False,True
+TXN007202,,2026-09-03,75166.64,INR,Electronics,Net Banking,Failed,Delhi,True,False,False,False,False,False
+TXN007224,2310.0,2026-10-26,72284.84,inr,Healthcare,Credit Card,Pending,Bengaluru,False,False,False,True,False,False
+TXN007272,1247.0,invalid_date,17697.15,INR,Healthcare,Net Banking,Success,Jaipur,False,False,False,False,False,True
+TXN007273,,2026-11-28,27909.08,INR,Healthcare,UPI,Success,Delhi,True,False,False,False,False,False
+TXN007283,3854.0,2026-10-11,-500.0,INR,Healthcare,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN007299,2720.0,2026-03-13,20310.27,inr,Retail,Credit Card,Success,Mumbai,False,False,False,True,False,False
+TXN007312,1331.0,2026-05-07,49901.31,inr,Healthcare,Credit Card,Failed,Delhi,False,False,False,True,False,False
+TXN007314,1634.0,2025-12-21,-500.0,INR,Electronics,UPI,Success,Pune,False,False,True,False,False,False
+TXN007318,4517.0,2026-10-26,53361.08,INR,Grocery,Unknown,Success,Pune,False,False,False,False,True,False
+TXN007329,2567.0,invalid_date,22446.61,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,False,False,False,True
+TXN007331,2000.0,2026-11-20,-500.0,INR,Retail,UPI,Success,Jaipur,False,False,True,False,False,False
+TXN007347,1147.0,invalid_date,15371.43,INR,Electronics,Credit Card,Success,Pune,False,False,False,False,False,True
+TXN007351,,2026-12-04,87424.16,INR,Healthcare,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN007352,,2026-10-20,50379.19,INR,Retail,UPI,Success,Delhi,True,False,False,False,False,False
+TXN007355,4700.0,invalid_date,21582.4,INR,Electronics,UPI,Success,Mumbai,False,False,False,False,False,True
+TXN007394,2197.0,2026-11-18,-500.0,INR,Grocery,UPI,Success,Delhi,False,False,True,False,False,False
+TXN007424,,2026-10-28,1185.53,inr,Travel,Debit Card,Success,Pune,True,False,False,True,False,False
+TXN007429,4554.0,invalid_date,99779.09,INR,Travel,Net Banking,Success,Pune,False,False,False,False,False,True
+TXN007433,,2026-08-03,11404.54,INR,Travel,Debit Card,Success,Jaipur,True,False,False,False,False,False
+TXN007434,3921.0,invalid_date,97426.47,INR,Travel,Unknown,Success,Jaipur,False,False,False,False,True,True
+TXN007453,4420.0,2026-02-19,69130.61,INR,Healthcare,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN007454,4847.0,2026-03-27,-500.0,INR,Healthcare,UPI,Success,Delhi,False,False,True,False,False,False
+TXN007464,4627.0,invalid_date,8007.03,INR,Retail,Credit Card,Success,Jaipur,False,False,False,False,False,True
+TXN007470,,2026-03-11,21377.46,INR,Electronics,Debit Card,Success,Jaipur,True,False,False,False,False,False
+TXN007502,1339.0,2026-05-15,-500.0,INR,Grocery,Net Banking,Failed,Jaipur,False,False,True,False,False,False
+TXN007515,2129.0,2026-08-09,-500.0,INR,Travel,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN007523,2906.0,2026-11-22,93869.88,INR,Travel,Unknown,Failed,Delhi,False,False,False,False,True,False
+TXN007538,,2026-11-30,54250.54,INR,Healthcare,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN007540,3522.0,invalid_date,66451.66,INR,Electronics,Net Banking,Pending,Mumbai,False,False,False,False,False,True
+TXN007545,2602.0,2026-05-29,-500.0,INR,Grocery,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN007555,3473.0,invalid_date,93668.94,INR,Electronics,UPI,Success,Jaipur,False,False,False,False,False,True
+TXN007594,3595.0,invalid_date,36651.19,INR,Retail,UPI,Success,Pune,False,False,False,False,False,True
+TXN007595,2966.0,invalid_date,63258.92,INR,Electronics,Debit Card,Pending,Bengaluru,False,False,False,False,False,True
+TXN007639,,2026-02-08,52612.75,INR,Healthcare,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN007646,3153.0,2026-06-08,-500.0,INR,Electronics,Debit Card,Pending,Pune,False,False,True,False,False,False
+TXN007652,3179.0,2026-07-02,76103.48,inr,Travel,UPI,Success,Jaipur,False,False,False,True,False,False
+TXN007667,,2026-10-25,6875.97,INR,Grocery,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN007686,,2026-05-21,46382.02,INR,Travel,UPI,Success,Delhi,True,False,False,False,False,False
+TXN007691,4556.0,2026-09-19,-500.0,INR,Grocery,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN007693,2496.0,2026-01-08,-500.0,INR,Travel,Net Banking,Success,Delhi,False,False,True,False,False,False
+TXN007705,4751.0,2026-10-25,-500.0,INR,Retail,UPI,Success,Pune,False,False,True,False,False,False
+TXN007711,2052.0,2026-08-06,-500.0,INR,Retail,Debit Card,Success,Delhi,False,False,True,False,False,False
+TXN007730,4797.0,invalid_date,64937.44,INR,Healthcare,Net Banking,Failed,Delhi,False,False,False,False,False,True
+TXN007738,3480.0,2026-09-16,-500.0,INR,Retail,Debit Card,Success,Mumbai,False,False,True,False,False,False
+TXN007765,2870.0,2026-01-27,45840.7,inr,Grocery,Debit Card,Success,Mumbai,False,False,False,True,False,False
+TXN007791,4799.0,2026-06-13,65425.31,INR,Grocery,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN007796,2600.0,2026-11-16,-500.0,INR,Electronics,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN007811,3023.0,2026-05-26,-500.0,INR,Grocery,UPI,Success,Mumbai,False,False,True,False,False,False
+TXN007830,,2026-02-24,13557.29,INR,Healthcare,Credit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN007844,4467.0,2026-06-28,-500.0,INR,Retail,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN007845,,2026-09-29,18032.12,INR,Travel,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN007852,,2026-03-07,97194.48,INR,Retail,UPI,Success,Bengaluru,True,False,False,False,False,False
+TXN007860,,2026-02-15,56790.7,INR,Grocery,Debit Card,Failed,Bengaluru,True,False,False,False,False,False
+TXN007873,,2026-07-15,2532.12,INR,Electronics,Credit Card,Pending,Bengaluru,True,False,False,False,False,False
+TXN007908,3859.0,2026-05-18,70219.8,inr,Retail,Net Banking,Success,Pune,False,False,False,True,False,False
+TXN007928,2095.0,2026-05-06,-500.0,INR,Retail,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN007962,,2026-09-22,61413.95,INR,Travel,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN007968,1936.0,invalid_date,-500.0,INR,Retail,Net Banking,Success,Pune,False,False,True,False,False,True
+TXN007981,,2026-02-07,21727.97,INR,Electronics,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN007994,1380.0,invalid_date,19116.57,INR,Travel,Debit Card,Failed,Pune,False,False,False,False,False,True
+TXN008018,,2026-10-27,44964.55,INR,Retail,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN008028,1172.0,2026-03-04,47341.37,INR,Healthcare,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN008029,2699.0,2026-07-29,-500.0,INR,Healthcare,Credit Card,Failed,Mumbai,False,False,True,False,False,False
+TXN008084,4014.0,invalid_date,62552.21,INR,Grocery,Debit Card,Success,Jaipur,False,False,False,False,False,True
+TXN008090,2922.0,2026-06-09,-500.0,INR,Grocery,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN008106,3188.0,2026-03-08,-500.0,INR,Healthcare,Debit Card,Success,Mumbai,False,False,True,False,False,False
+TXN008110,4312.0,invalid_date,12775.38,INR,Retail,Net Banking,Success,Bengaluru,False,False,False,False,False,True
+TXN008137,4266.0,invalid_date,11042.83,INR,Electronics,UPI,Success,Bengaluru,False,False,False,False,False,True
+TXN008139,4528.0,2026-02-04,-500.0,INR,Electronics,Net Banking,Success,Delhi,False,False,True,False,False,False
+TXN008151,4256.0,2026-11-17,-500.0,INR,Grocery,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN008167,1427.0,2026-08-19,18505.86,inr,Grocery,Credit Card,Success,Mumbai,False,False,False,True,False,False
+TXN008178,1292.0,2026-12-04,35416.67,INR,Grocery,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN008182,1403.0,invalid_date,92888.22,INR,Electronics,Credit Card,Success,Mumbai,False,False,False,False,False,True
+TXN008217,3358.0,2026-10-22,-500.0,INR,Travel,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN008226,4083.0,2026-05-19,-500.0,INR,Healthcare,Net Banking,Success,Bengaluru,False,False,True,False,False,False
+TXN008232,,2026-05-17,55189.01,INR,Retail,Net Banking,Failed,Pune,True,False,False,False,False,False
+TXN008252,,2026-10-01,1399.52,INR,Electronics,Debit Card,Success,Bengaluru,True,False,False,False,False,False
+TXN008253,1163.0,2026-07-11,40721.3,inr,Grocery,UPI,Success,Delhi,False,False,False,True,False,False
+TXN008263,,2026-01-28,22623.9,INR,Healthcare,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN008290,,2026-02-13,99969.17,INR,Healthcare,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN008291,2704.0,2025-12-22,76756.26,INR,Grocery,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN008306,2752.0,2026-01-17,20655.84,INR,Retail,Unknown,Success,Mumbai,False,False,False,False,True,False
+TXN008310,,2026-01-07,31825.18,INR,Electronics,Debit Card,Pending,Jaipur,True,False,False,False,False,False
+TXN008313,2642.0,2026-05-18,1427.94,inr,Healthcare,Debit Card,Success,Delhi,False,False,False,True,False,False
+TXN008374,1416.0,2026-04-22,67768.59,inr,Electronics,Net Banking,Success,Delhi,False,False,False,True,False,False
+TXN008378,1278.0,2026-04-03,-500.0,INR,Healthcare,Net Banking,Success,Mumbai,False,False,True,False,False,False
+TXN008386,3209.0,2026-07-30,-500.0,INR,Travel,Debit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN008392,,2026-02-15,86934.2,INR,Travel,UPI,Success,Jaipur,True,False,False,False,False,False
+TXN008412,,2026-07-13,23593.18,INR,Healthcare,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN008424,2426.0,invalid_date,52704.79,INR,Grocery,Net Banking,Pending,Mumbai,False,False,False,False,False,True
+TXN008436,1284.0,2026-12-01,49903.36,inr,Healthcare,UPI,Success,Bengaluru,False,False,False,True,False,False
+TXN008438,,2026-06-23,30209.26,INR,Electronics,Credit Card,Success,Jaipur,True,False,False,False,False,False
+TXN008465,2876.0,2026-06-09,-500.0,INR,Electronics,UPI,Success,Delhi,False,False,True,False,False,False
+TXN008478,3147.0,2026-02-27,-500.0,INR,Travel,UPI,Success,Jaipur,False,False,True,False,False,False
+TXN008488,3035.0,2026-09-23,-500.0,INR,Healthcare,Credit Card,Success,Delhi,False,False,True,False,False,False
+TXN008494,4417.0,2026-02-28,-500.0,INR,Retail,UPI,Success,Jaipur,False,False,True,False,False,False
+TXN008536,4262.0,2026-01-05,-500.0,INR,Travel,UPI,Success,Bengaluru,False,False,True,False,False,False
+TXN008552,,2026-06-16,78765.68,INR,Retail,UPI,Success,Mumbai,True,False,False,False,False,False
+TXN008590,4238.0,2026-07-26,51866.68,inr,Retail,UPI,Success,Mumbai,False,False,False,True,False,False
+TXN008594,2779.0,2026-10-03,12574.91,INR,Grocery,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN008623,4517.0,invalid_date,78604.21,INR,Healthcare,Net Banking,Success,Pune,False,False,False,False,False,True
+TXN008645,1165.0,2026-12-11,23077.04,inr,Travel,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN008654,1235.0,invalid_date,38240.21,INR,Electronics,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN008656,3965.0,2026-08-05,18628.73,INR,Retail,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN008657,,2025-12-23,95399.1,INR,Grocery,UPI,Success,Pune,True,False,False,False,False,False
+TXN008659,1922.0,2026-02-07,-500.0,INR,Retail,Debit Card,Success,Pune,False,False,True,False,False,False
+TXN008663,,2026-04-12,93199.74,INR,Electronics,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN008704,,2026-01-15,52200.49,INR,Retail,Debit Card,Failed,Jaipur,True,False,False,False,False,False
+TXN008725,4723.0,2026-07-28,84829.44,INR,Retail,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN008731,,2026-10-12,61612.74,INR,Electronics,Net Banking,Success,Jaipur,True,False,False,False,False,False
+TXN008733,2544.0,2026-05-01,-500.0,INR,Retail,Net Banking,Success,Jaipur,False,False,True,False,False,False
+TXN008743,,2026-03-15,63023.66,INR,Travel,Debit Card,Success,Delhi,True,False,False,False,False,False
+TXN008779,1588.0,2026-04-08,16179.67,inr,Retail,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN008790,,2026-07-17,62877.12,INR,Travel,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN008799,4390.0,2026-02-05,17351.29,INR,Grocery,Unknown,Success,Bengaluru,False,False,False,False,True,False
+TXN008898,3218.0,2025-12-24,34522.37,inr,Electronics,Net Banking,Failed,Bengaluru,False,False,False,True,False,False
+TXN008936,3634.0,2026-05-13,41557.72,INR,Electronics,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN008939,4582.0,2026-01-24,69293.24,inr,Retail,Net Banking,Success,Bengaluru,False,False,False,True,False,False
+TXN008973,2309.0,2026-06-29,-500.0,INR,Retail,UPI,Success,Bengaluru,False,False,True,False,False,False
+TXN008991,1064.0,2026-08-29,72590.22,inr,Healthcare,Credit Card,Success,Mumbai,False,False,False,True,False,False
+TXN009008,2841.0,2026-04-17,97891.06,INR,Electronics,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN009037,3468.0,2026-12-14,91208.4,inr,Healthcare,Credit Card,Success,Pune,False,False,False,True,False,False
+TXN009039,4921.0,2026-12-08,84544.06,inr,Healthcare,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN009058,1937.0,2026-05-25,37700.61,inr,Healthcare,Debit Card,Success,Delhi,False,False,False,True,False,False
+TXN009090,2422.0,2026-01-16,18930.7,INR,Retail,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN009109,2379.0,2026-03-02,38513.78,INR,Retail,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN009161,,2026-01-28,49876.13,INR,Retail,UPI,Success,Pune,True,False,False,False,False,False
+TXN009183,4486.0,2026-05-20,-500.0,INR,Travel,Debit Card,Pending,Mumbai,False,False,True,False,False,False
+TXN009227,3885.0,invalid_date,1534.48,INR,Travel,UPI,Success,Jaipur,False,False,False,False,False,True
+TXN009237,3226.0,2026-10-22,-500.0,INR,Grocery,Credit Card,Success,Jaipur,False,False,True,False,False,False
+TXN009256,,2026-02-17,95008.92,INR,Electronics,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN009269,3815.0,invalid_date,63140.42,INR,Grocery,Net Banking,Success,Delhi,False,False,False,False,False,True
+TXN009291,3285.0,2026-08-15,-500.0,INR,Healthcare,Net Banking,Success,Delhi,False,False,True,False,False,False
+TXN009294,4673.0,invalid_date,87490.42,INR,Electronics,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN009304,,2026-06-26,27888.05,INR,Grocery,Net Banking,Success,Delhi,True,False,False,False,False,False
+TXN009316,,2025-12-19,8480.19,INR,Retail,Net Banking,Success,Bengaluru,True,False,False,False,False,False
+TXN009321,2155.0,2026-08-14,-500.0,INR,Retail,UPI,Success,Delhi,False,False,True,False,False,False
+TXN009343,,2026-12-09,43310.53,INR,Electronics,Debit Card,Success,Mumbai,True,False,False,False,False,False
+TXN009355,,2026-09-14,93292.63,INR,Travel,Credit Card,Pending,Bengaluru,True,False,False,False,False,False
+TXN009358,1310.0,2026-10-18,96407.74,INR,Healthcare,Unknown,Pending,Mumbai,False,False,False,False,True,False
+TXN009375,2122.0,2026-01-12,16963.1,inr,Healthcare,Debit Card,Success,Pune,False,False,False,True,False,False
+TXN009382,,2026-06-17,42371.06,INR,Healthcare,UPI,Failed,Pune,True,False,False,False,False,False
+TXN009393,,2026-09-13,44582.28,INR,Travel,Net Banking,Failed,Mumbai,True,False,False,False,False,False
+TXN009419,1295.0,2026-05-03,41402.54,INR,Travel,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN009427,,2026-08-19,10953.71,INR,Grocery,UPI,Success,Pune,True,False,False,False,False,False
+TXN009429,2759.0,2026-06-26,39919.77,INR,Grocery,Unknown,Success,Jaipur,False,False,False,False,True,False
+TXN009449,,2026-08-12,62201.24,INR,Travel,Debit Card,Success,Pune,True,False,False,False,False,False
+TXN009460,2640.0,invalid_date,36680.44,INR,Healthcare,Debit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN009498,4475.0,invalid_date,24456.27,INR,Grocery,UPI,Success,Pune,False,False,False,False,False,True
+TXN009499,4673.0,2026-02-15,-500.0,INR,Electronics,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN009501,4680.0,2026-06-13,10397.66,inr,Travel,Credit Card,Success,Mumbai,False,False,False,True,False,False
+TXN009591,1932.0,2026-12-10,-500.0,INR,Retail,Debit Card,Success,Pune,False,False,True,False,False,False
+TXN009598,,2026-04-23,27769.15,inr,Healthcare,Credit Card,Success,Pune,True,False,False,True,False,False
+TXN009633,,2026-08-29,83845.0,INR,Travel,Debit Card,Failed,Jaipur,True,False,False,False,False,False
+TXN009648,3816.0,2026-07-11,83671.47,INR,Electronics,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN009660,4635.0,2026-08-15,-500.0,INR,Electronics,Net Banking,Success,Pune,False,False,True,False,False,False
+TXN009689,2090.0,2026-09-05,76589.23,inr,Retail,Net Banking,Success,Mumbai,False,False,False,True,False,False
+TXN009713,3078.0,invalid_date,91705.93,INR,Travel,Credit Card,Success,Bengaluru,False,False,False,False,False,True
+TXN009744,1978.0,2026-11-29,54528.35,INR,Travel,Unknown,Success,Delhi,False,False,False,False,True,False
+TXN009753,4172.0,2026-09-01,-500.0,INR,Electronics,UPI,Success,Pune,False,False,True,False,False,False
+TXN009782,1900.0,2026-01-27,62264.27,inr,Travel,Credit Card,Failed,Mumbai,False,False,False,True,False,False
+TXN009787,3092.0,2026-10-20,86387.3,inr,Grocery,Credit Card,Success,Jaipur,False,False,False,True,False,False
+TXN009811,4958.0,2026-10-18,92648.19,inr,Travel,Net Banking,Success,Mumbai,False,False,False,True,False,False
+TXN009816,1486.0,invalid_date,45195.69,INR,Grocery,UPI,Success,Delhi,False,False,False,False,False,True
+TXN009866,4150.0,2026-02-12,-500.0,INR,Retail,Credit Card,Success,Jaipur,False,False,True,False,False,False
+TXN009904,,2026-07-18,37409.54,INR,Travel,Net Banking,Success,Pune,True,False,False,False,False,False
+TXN009910,1911.0,2026-05-05,-500.0,INR,Healthcare,UPI,Success,Pune,False,False,True,False,False,False
+TXN009941,3293.0,2026-05-28,56635.67,inr,Retail,Debit Card,Success,Delhi,False,False,False,True,False,False
+TXN009975,3215.0,invalid_date,8974.85,INR,Healthcare,Debit Card,Success,Jaipur,False,False,False,False,False,True
+TXN009980,1412.0,2026-05-15,-500.0,INR,Travel,Credit Card,Success,Bengaluru,False,False,True,False,False,False
+TXN009986,3815.0,2025-12-19,-500.0,INR,Healthcare,Debit Card,Success,Mumbai,False,False,True,False,False,False
+TXN010000,3460.0,invalid_date,85716.6,INR,Retail,UPI,Success,Bengaluru,False,False,False,False,False,True
+TXN006253,2101.0,2026-03-04,24085.0,INR,Travel,UPI,Success,Pune,False,True,False,False,False,False
+TXN004685,3067.0,2026-01-09,14175.0,INR,Electronics,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN001732,4615.0,2026-08-30,54314.54,INR,Retail,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN004743,2711.0,2026-01-10,57662.14,INR,Grocery,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN004522,3793.0,2026-04-17,62790.43,INR,Healthcare,UPI,Success,Jaipur,False,True,False,False,False,False
+TXN006341,2189.0,2026-01-30,61319.29,INR,Retail,Credit Card,Success,Pune,False,True,False,False,False,False
+TXN000577,4703.0,2026-06-01,98224.86,INR,Electronics,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN005203,4346.0,2026-01-03,42182.74,INR,Healthcare,Credit Card,Pending,Delhi,False,True,False,False,False,False
+TXN006364,2029.0,2026-08-09,30681.72,INR,Grocery,Credit Card,Success,Pune,False,True,False,False,False,False
+TXN000440,2590.0,2026-09-05,15639.03,INR,Travel,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN002751,1980.0,2026-11-18,85699.13,INR,Retail,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN007488,3043.0,2026-08-30,43805.26,INR,Electronics,Credit Card,Pending,Jaipur,False,True,False,False,False,False
+TXN005273,1966.0,2026-10-26,60409.45,INR,Healthcare,UPI,Success,Delhi,False,True,False,False,False,False
+TXN005654,2860.0,2026-02-21,14453.99,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN004000,3080.0,2026-09-14,64263.61,INR,Travel,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN006034,4792.0,2026-08-07,53114.72,INR,Electronics,Credit Card,Pending,Delhi,False,True,False,False,False,False
+TXN000583,1426.0,2026-12-14,32501.57,INR,Electronics,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN009931,2371.0,2026-02-22,29955.32,INR,Travel,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN007052,2729.0,2026-01-14,14104.81,INR,Travel,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN008159,4728.0,2026-06-07,88699.14,INR,Electronics,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN009897,4201.0,2026-11-11,6210.52,INR,Retail,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN002250,2693.0,2026-06-13,60135.03,INR,Healthcare,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN004641,4370.0,2026-03-08,72438.0,INR,Electronics,Credit Card,Success,Jaipur,False,True,False,False,False,False
+TXN009486,4116.0,2026-04-24,67720.17,INR,Retail,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN004948,3079.0,2026-11-07,24183.03,INR,Healthcare,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN009921,1891.0,2026-08-16,47344.82,INR,Healthcare,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN001964,4273.0,2026-06-30,39659.66,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN008244,4192.0,2026-12-05,15810.31,INR,Grocery,Credit Card,Success,Pune,False,True,False,False,False,False
+TXN006591,1040.0,2026-06-13,42333.86,INR,Electronics,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN008848,1913.0,2026-01-03,20893.2,INR,Electronics,UPI,Success,Pune,False,True,False,False,False,False
+TXN000322,1430.0,2026-12-15,63454.9,INR,Retail,Debit Card,Failed,Delhi,False,True,False,False,False,False
+TXN002679,3318.0,2026-05-17,91157.57,INR,Grocery,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN004626,2538.0,2026-04-11,70101.19,INR,Retail,UPI,Success,Pune,False,True,False,False,False,False
+TXN004950,2472.0,2026-05-29,54931.91,INR,Travel,UPI,Pending,Mumbai,False,True,False,False,False,False
+TXN008329,1654.0,2026-03-23,6739.58,INR,Healthcare,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN003338,1202.0,2026-07-27,11041.52,INR,Travel,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN005590,4386.0,2026-03-19,57394.58,INR,Healthcare,Credit Card,Failed,Mumbai,False,True,False,False,False,False
+TXN000252,2975.0,2026-07-25,6307.7,INR,Travel,Net Banking,Success,Mumbai,False,True,False,False,False,False
+TXN003974,2031.0,2026-05-10,5748.04,INR,Retail,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN006631,2942.0,2026-10-30,67816.32,INR,Travel,UPI,Success,Pune,False,True,False,False,False,False
+TXN005548,1195.0,2026-11-27,39469.89,INR,Grocery,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN000036,1255.0,2026-04-04,19897.31,INR,Electronics,Debit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN008363,4088.0,2026-03-04,30090.61,INR,Electronics,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN001514,2322.0,2026-08-01,75235.48,INR,Grocery,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN009318,3297.0,2026-11-24,72026.42,INR,Grocery,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN000040,3526.0,2026-10-07,76322.73,INR,Grocery,UPI,Success,Pune,False,True,False,False,False,False
+TXN004820,4727.0,2026-03-09,88436.91,INR,Healthcare,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN003466,,2026-04-01,50417.32,INR,Healthcare,Net Banking,Success,Delhi,True,True,False,False,False,False
+TXN001761,2538.0,2026-11-22,4492.77,INR,Grocery,UPI,Success,Delhi,False,True,False,False,False,False
+TXN002305,4662.0,2026-06-26,53179.02,INR,Electronics,Credit Card,Success,Mumbai,False,True,False,False,False,False
+TXN003724,4974.0,2026-08-06,75095.18,INR,Electronics,Net Banking,Pending,Mumbai,False,True,False,False,False,False
+TXN008285,4183.0,2026-06-05,97312.89,INR,Grocery,UPI,Success,Jaipur,False,True,False,False,False,False
+TXN004994,3209.0,2026-02-15,14086.37,INR,Electronics,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN008128,3344.0,2026-08-28,63853.76,INR,Electronics,Credit Card,Success,Jaipur,False,True,False,False,False,False
+TXN003033,3252.0,2026-08-14,56506.63,INR,Travel,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN007939,1278.0,2026-04-29,76350.57,INR,Retail,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN003040,1790.0,2026-04-08,83727.34,INR,Healthcare,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN009656,2655.0,2026-02-16,11235.05,INR,Retail,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN002546,2590.0,2026-02-08,30604.06,INR,Retail,Net Banking,Pending,Pune,False,True,False,False,False,False
+TXN002593,3128.0,2026-04-19,82137.06,INR,Electronics,Debit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN001189,3266.0,2026-06-23,62325.18,INR,Healthcare,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN007967,1839.0,2026-06-02,58400.3,INR,Retail,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN006078,1737.0,2026-01-10,52052.18,INR,Electronics,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN000108,3659.0,2026-08-10,28879.4,INR,Travel,Credit Card,Pending,Delhi,False,True,False,False,False,False
+TXN001316,2195.0,2026-10-25,50632.53,INR,Healthcare,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN008188,1745.0,2026-05-26,9559.07,INR,Healthcare,UPI,Pending,Pune,False,True,False,False,False,False
+TXN002754,3606.0,2026-04-02,84888.4,INR,Retail,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN009754,1887.0,2026-04-24,87996.92,INR,Electronics,Credit Card,Success,Mumbai,False,True,False,False,False,False
+TXN006232,3529.0,2026-02-20,99392.03,INR,Retail,Net Banking,Failed,Jaipur,False,True,False,False,False,False
+TXN002877,3657.0,2026-09-12,64857.11,INR,Electronics,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN005324,2586.0,2026-08-18,58083.82,INR,Grocery,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN000800,2769.0,2026-09-21,39675.06,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN003571,4198.0,2026-10-06,62827.57,INR,Travel,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN002895,2043.0,2026-09-02,38406.62,INR,Retail,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN002928,2282.0,2026-06-16,44093.64,INR,Retail,Net Banking,Success,Mumbai,False,True,False,False,False,False
+TXN008179,3686.0,2026-04-30,23536.77,INR,Electronics,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN000972,2673.0,2026-10-08,4775.81,INR,Electronics,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN006688,1414.0,2026-04-27,26940.94,INR,Travel,UPI,Failed,Delhi,False,True,False,False,False,False
+TXN008576,1865.0,2026-01-16,82927.82,INR,Travel,UPI,Pending,Bengaluru,False,True,False,False,False,False
+TXN002021,2211.0,2026-07-19,98672.53,INR,Healthcare,UPI,Success,Delhi,False,True,False,False,False,False
+TXN009055,4866.0,2026-04-19,39734.65,INR,Healthcare,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN000953,3458.0,2026-08-03,45850.3,INR,Retail,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN005360,2365.0,2026-06-27,70973.21,INR,Travel,UPI,Success,Jaipur,False,True,False,False,False,False
+TXN003858,1073.0,2026-09-30,95679.16,INR,Retail,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN005862,3377.0,2026-10-18,76261.64,INR,Travel,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN003146,3208.0,2026-05-21,58398.18,INR,Healthcare,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN003306,2018.0,2026-08-23,12031.37,INR,Electronics,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN003007,3396.0,2026-02-14,54594.62,INR,Grocery,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN009002,1075.0,2026-03-15,71140.03,INR,Electronics,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN007771,1907.0,2026-01-31,55058.4,INR,Electronics,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN007439,3353.0,2026-03-21,54498.77,INR,Grocery,UPI,Success,Pune,False,True,False,False,False,False
+TXN007943,3291.0,2026-05-30,60819.69,INR,Healthcare,UPI,Success,Delhi,False,True,False,False,False,False
+TXN009239,3574.0,2026-09-21,63539.79,INR,Electronics,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN001057,2798.0,2026-07-11,13503.46,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN003155,1274.0,2026-05-16,62429.0,INR,Electronics,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN003788,1084.0,2026-05-27,65960.5,INR,Grocery,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN009190,1845.0,2026-02-19,83591.1,INR,Travel,Net Banking,Success,Mumbai,False,True,False,False,False,False
+TXN007826,4461.0,2026-04-28,83866.31,INR,Electronics,UPI,Success,Pune,False,True,False,False,False,False
+TXN007540,3522.0,invalid_date,66451.66,INR,Electronics,Net Banking,Pending,Mumbai,False,True,False,False,False,True
+TXN007232,3778.0,2026-03-13,92603.99,INR,Grocery,UPI,Success,Pune,False,True,False,False,False,False
+TXN000765,2443.0,2026-10-22,47051.99,INR,Grocery,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN005020,3569.0,2026-08-10,72535.29,INR,Retail,Net Banking,Success,Mumbai,False,True,False,False,False,False
+TXN004904,3880.0,2026-08-07,50189.34,INR,Retail,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN008094,1965.0,2026-11-13,76121.11,INR,Travel,Net Banking,Failed,Pune,False,True,False,False,False,False
+TXN006844,2369.0,2026-09-05,53523.88,INR,Retail,Credit Card,Success,Jaipur,False,True,False,False,False,False
+TXN002166,4695.0,2026-01-17,41799.84,INR,Healthcare,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN001863,4391.0,2026-11-05,8613.65,INR,Travel,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN007851,2259.0,2026-03-30,71096.85,INR,Grocery,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN009124,1970.0,2026-01-11,54723.11,INR,Healthcare,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN002341,,2026-01-08,54727.01,INR,Electronics,UPI,Success,Delhi,True,True,False,False,False,False
+TXN005528,2263.0,2026-08-31,65283.55,INR,Travel,Debit Card,Failed,Pune,False,True,False,False,False,False
+TXN006744,1145.0,2026-10-09,29116.43,INR,Grocery,Debit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN004004,2785.0,2026-12-16,3068.75,INR,Retail,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN001124,1974.0,2026-04-28,34236.26,INR,Electronics,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN008710,4569.0,2026-06-24,15981.01,INR,Electronics,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN004050,2826.0,2026-02-21,39359.39,INR,Retail,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN007641,3531.0,2026-11-17,56987.27,INR,Retail,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN000766,4121.0,2026-09-28,41387.92,INR,Electronics,Credit Card,Success,Pune,False,True,False,False,False,False
+TXN002345,3350.0,2026-01-15,31476.28,INR,Travel,Net Banking,Pending,Pune,False,True,False,False,False,False
+TXN004072,4131.0,2026-06-19,32236.62,INR,Healthcare,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN007217,3449.0,2026-04-14,42898.9,INR,Retail,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN004217,,2026-02-20,98141.4,INR,Electronics,Net Banking,Failed,Jaipur,True,True,False,False,False,False
+TXN007953,4638.0,2026-06-10,24072.76,INR,Healthcare,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN005971,3981.0,2026-09-16,55155.19,INR,Healthcare,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN003351,1636.0,2026-04-07,90401.62,INR,Grocery,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN004696,4342.0,2026-04-21,38340.88,INR,Travel,Net Banking,Success,Bengaluru,False,True,False,False,False,False
+TXN003400,3887.0,2026-12-15,79595.9,INR,Electronics,Debit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN004082,2139.0,2026-07-23,36125.69,INR,Travel,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN009150,4394.0,2026-10-01,80335.62,INR,Electronics,Credit Card,Success,Mumbai,False,True,False,False,False,False
+TXN001225,2667.0,2026-06-17,51023.94,INR,Retail,Credit Card,Success,Mumbai,False,True,False,False,False,False
+TXN006293,1135.0,2026-11-26,16438.71,INR,Grocery,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN003123,2886.0,2026-04-05,71078.9,INR,Retail,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN000511,4978.0,2026-07-20,10204.21,INR,Retail,Debit Card,Failed,Delhi,False,True,False,False,False,False
+TXN005795,2614.0,2026-10-23,14743.55,INR,Retail,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN008182,1403.0,invalid_date,92888.22,INR,Electronics,Credit Card,Success,Mumbai,False,True,False,False,False,True
+TXN009418,1669.0,2026-08-16,74136.01,INR,Grocery,UPI,Success,Delhi,False,True,False,False,False,False
+TXN000097,1958.0,2026-02-18,68969.11,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN006682,2360.0,2026-03-10,45237.05,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN001513,3975.0,2026-11-07,18019.1,INR,Travel,UPI,Success,Jaipur,False,True,False,False,False,False
+TXN008792,2756.0,2026-03-28,86175.87,INR,Healthcare,UPI,Success,Pune,False,True,False,False,False,False
+TXN000120,1458.0,2026-09-10,50664.2,INR,Retail,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN007792,3480.0,2026-09-07,14894.76,INR,Travel,UPI,Success,Pune,False,True,False,False,False,False
+TXN006518,3261.0,2026-11-26,43119.11,INR,Grocery,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN000034,3218.0,2026-06-09,52527.04,INR,Grocery,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN007888,3433.0,2026-02-26,23734.6,INR,Travel,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN006831,3469.0,2026-09-11,12764.66,INR,Retail,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN005422,4887.0,2026-08-05,18862.46,INR,Electronics,UPI,Success,Pune,False,True,False,False,False,False
+TXN001069,2334.0,2026-06-25,28951.23,INR,Electronics,UPI,Success,Delhi,False,True,False,False,False,False
+TXN001348,3803.0,2026-06-29,72732.36,INR,Travel,Credit Card,Success,Jaipur,False,True,False,False,False,False
+TXN004748,2003.0,2026-06-01,89433.84,INR,Travel,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN006006,1979.0,2026-05-16,12079.36,INR,Electronics,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN006040,1938.0,2026-10-25,84789.18,INR,Travel,Debit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN003818,4211.0,2026-04-24,79268.02,INR,Travel,UPI,Success,Delhi,False,True,False,False,False,False
+TXN008447,2996.0,2026-07-25,94830.55,INR,Retail,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN005270,3083.0,2026-02-01,22402.09,INR,Electronics,UPI,Success,Delhi,False,True,False,False,False,False
+TXN006898,2312.0,2026-03-02,25654.32,INR,Travel,UPI,Success,Delhi,False,True,False,False,False,False
+TXN005310,2811.0,2026-10-21,13297.53,INR,Grocery,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN000032,1908.0,2026-05-28,85179.02,INR,Electronics,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN005675,2977.0,2026-11-27,94891.37,INR,Travel,Debit Card,Success,Jaipur,False,True,False,False,False,False
+TXN004387,2040.0,2026-03-12,88679.54,INR,Electronics,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN000030,2773.0,2026-09-15,2650.63,INR,Travel,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN004203,2375.0,2026-05-15,44749.74,INR,Grocery,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN007508,4005.0,2026-11-15,50717.57,INR,Retail,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN000736,3684.0,2026-09-06,95234.45,inr,Travel,Credit Card,Failed,Bengaluru,False,True,False,True,False,False
+TXN002068,4628.0,2026-05-03,-500.0,INR,Grocery,Net Banking,Success,Pune,False,True,True,False,False,False
+TXN000107,4121.0,2026-01-13,16554.14,INR,Travel,UPI,Success,Delhi,False,True,False,False,False,False
+TXN009645,2892.0,2026-03-01,14592.21,INR,Healthcare,Credit Card,Pending,Mumbai,False,True,False,False,False,False
+TXN008895,2977.0,2026-09-12,17153.6,INR,Retail,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN008021,2144.0,2025-12-24,89124.72,INR,Electronics,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN002233,4753.0,2026-11-16,19757.31,INR,Retail,Net Banking,Pending,Jaipur,False,True,False,False,False,False
+TXN000994,2725.0,2026-10-05,90803.73,INR,Healthcare,Net Banking,Failed,Delhi,False,True,False,False,False,False
+TXN009413,4253.0,2026-11-11,9484.43,INR,Electronics,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN007059,4869.0,2026-04-24,38924.35,INR,Grocery,UPI,Success,Pune,False,True,False,False,False,False
+TXN006790,3961.0,2026-09-18,18917.7,INR,Grocery,Debit Card,Success,Delhi,False,True,False,False,False,False
+TXN000361,4382.0,2026-05-29,64496.07,INR,Grocery,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN000305,3171.0,2026-01-08,1324.45,INR,Retail,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN002628,1018.0,2026-07-09,90199.39,INR,Electronics,Credit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN008966,4161.0,2026-04-30,95833.74,INR,Electronics,Debit Card,Failed,Bengaluru,False,True,False,False,False,False
+TXN004514,4639.0,2026-10-23,80758.16,INR,Travel,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN005911,1785.0,2026-09-13,71065.85,INR,Retail,Unknown,Success,Delhi,False,True,False,False,True,False
+TXN008314,4630.0,2026-01-13,77824.42,INR,Healthcare,UPI,Success,Bengaluru,False,True,False,False,False,False
+TXN003101,2461.0,2026-04-17,19985.08,INR,Travel,UPI,Success,Jaipur,False,True,False,False,False,False
+TXN005704,2725.0,2026-05-06,66997.97,INR,Healthcare,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN003899,2214.0,2026-05-26,32011.72,INR,Retail,Credit Card,Success,Pune,False,True,False,False,False,False
+TXN005441,3067.0,2026-03-20,30469.91,INR,Healthcare,Debit Card,Success,Bengaluru,False,True,False,False,False,False
+TXN007931,2343.0,2026-03-27,55181.66,INR,Retail,UPI,Success,Jaipur,False,True,False,False,False,False
+TXN000622,2911.0,2026-09-03,31245.97,INR,Travel,Credit Card,Success,Mumbai,False,True,False,False,False,False
+TXN007236,1638.0,2026-06-04,90287.9,INR,Travel,Net Banking,Success,Delhi,False,True,False,False,False,False
+TXN002499,1129.0,2026-10-12,66209.76,INR,Retail,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN000714,4055.0,2026-04-17,68636.15,INR,Retail,Credit Card,Success,Jaipur,False,True,False,False,False,False
+TXN008404,4224.0,2026-10-07,67689.91,INR,Travel,UPI,Success,Mumbai,False,True,False,False,False,False
+TXN002856,1309.0,2026-08-26,79227.38,INR,Retail,Net Banking,Success,Jaipur,False,True,False,False,False,False
+TXN004270,3016.0,2026-09-13,87261.24,INR,Grocery,Credit Card,Failed,Jaipur,False,True,False,False,False,False
+TXN002909,1510.0,2026-09-14,50951.54,INR,Electronics,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN008081,4581.0,2026-11-26,43851.55,INR,Electronics,Debit Card,Success,Mumbai,False,True,False,False,False,False
+TXN004517,2406.0,2026-08-12,88468.05,INR,Electronics,Net Banking,Success,Pune,False,True,False,False,False,False
+TXN001262,4698.0,2026-07-07,13926.44,INR,Healthcare,Debit Card,Success,Pune,False,True,False,False,False,False
+TXN003161,1474.0,2026-11-02,39212.29,INR,Grocery,Net Banking,Success,Mumbai,False,True,False,False,False,False
+TXN000971,2194.0,2026-04-27,38617.06,INR,Travel,Credit Card,Success,Delhi,False,True,False,False,False,False
+TXN003913,1765.0,2026-05-28,62102.37,INR,Retail,Credit Card,Success,Delhi,False,True,False,False,False,False

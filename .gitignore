@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+application_default_credentials.json
+credentials.json
+service-account*.json

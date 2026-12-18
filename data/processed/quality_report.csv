@@ -1,0 +1,7 @@
+Quality Check,Failed Records,Passed Records,Quality Score (%)
+Missing Customer ID,203,9997,98.01
+Duplicate Transaction,200,10000,98.04
+Invalid Amount,151,10049,98.52
+Inconsistent Currency,101,10099,99.01
+Invalid Payment Method,101,10099,99.01
+Invalid Transaction Date,102,10098,99.0

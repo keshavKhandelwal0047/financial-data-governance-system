@@ -1,0 +1,24 @@
+{
+    "generated_at": "2026-12-18T09:36:17.607004+00:00",
+    "source": "data/raw/transactions.csv",
+    "source_records": 10200,
+    "transformations": [
+        "Currency standardization",
+        "Data type conversion",
+        "Data quality validation",
+        "Duplicate identification",
+        "Record segregation"
+    ],
+    "destinations": [
+        {
+            "file": "data/processed/clean_transactions.csv",
+            "records": 9460,
+            "status": "Validated"
+        },
+        {
+            "file": "data/processed/rejected_transactions.csv",
+            "records": 740,
+            "status": "Quarantined"
+        }
+    ]
+}

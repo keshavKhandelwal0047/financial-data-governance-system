@@ -1,0 +1,10 @@
+column_name,data_type,description,classification,missing_values,unique_values,data_owner,data_steward
+transaction_id,str,Unique transaction identifier,Restricted,0,10000,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+customer_id,float64,Identifier associated with a customer,Confidential,203,3622,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+transaction_date,str,Date of financial transaction,Internal,0,367,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+amount,float64,Monetary value of transaction,Confidential,0,9845,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+currency,str,Transaction currency code,Internal,0,2,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+merchant_category,str,Business category of merchant,Internal,0,5,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+payment_method,str,Method used for payment,Internal,0,5,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+transaction_status,str,Current transaction status,Internal,0,3,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
+location,str,Transaction city,Confidential,0,5,Financial Data Management Team (Demo),Data Governance Analyst (Demo)
